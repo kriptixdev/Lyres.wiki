@@ -1,1 +1,1 @@
-Welcome to the Lyres wiki!
+_**Lyres**_
